@@ -1,0 +1,8 @@
+{
+  "name": "DSA Engineering Manual",
+  "description": "Interactive Swiss-Brutalist Data Structures & Algorithms Engineering Manual covering Stacks, Queues, Trees, BSTs, Huffman Coding, Tries, Heaps, and Graphs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

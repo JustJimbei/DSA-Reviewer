@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+:root {
+  --concrete: #D6D6D6;
+  --carbon: #0A0A0A;
+  --vermilion: #C81010;
+  --ochre: #E2A418;
+  --paper: #FFFFFF;
+}
+
+/* Enforce Razor-Sharp 0px Swiss-Brutalist Geometry Globally */
+*,
+*::before,
+*::after {
+  border-radius: 0px !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--concrete);
+  color: var(--carbon);
+}
+
+body {
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  background-color: var(--concrete);
+  color: var(--carbon);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Swiss-Brutalist 1px Hairline Utilities */
+.brutal-border {
+  border: 1px solid var(--carbon);
+}
+
+.brutal-border-white {
+  border: 1px solid var(--paper);
+}
+
+/* Snap-Invert 1px Interactive Button */
+.btn-snap {
+  border: 1px solid var(--carbon);
+  background-color: var(--paper);
+  color: var(--carbon);
+  transition: background-color 110ms linear, color 110ms linear, border-color 110ms linear;
+}
+
+.btn-snap:hover:not(:disabled) {
+  background-color: var(--carbon);
+  color: var(--paper);
+}
+
+.btn-snap:active:not(:disabled) {
+  background-color: var(--vermilion);
+  border-color: var(--vermilion);
+  color: var(--paper);
+}
+
+.btn-snap-dark {
+  border: 1px solid var(--paper);
+  background-color: var(--carbon);
+  color: var(--paper);
+  transition: background-color 110ms linear, color 110ms linear, border-color 110ms linear;
+}
+
+.btn-snap-dark:hover:not(:disabled) {
+  background-color: var(--paper);
+  color: var(--carbon);
+}
+
+.btn-snap-red {
+  border: 1px solid var(--vermilion);
+  background-color: var(--vermilion);
+  color: var(--paper);
+  transition: background-color 110ms linear, color 110ms linear, border-color 110ms linear;
+}
+
+.btn-snap-red:hover:not(:disabled) {
+  background-color: var(--carbon);
+  border-color: var(--carbon);
+  color: var(--paper);
+}
+
+/* Custom slim brutalist scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--concrete);
+  border-left: 1px solid var(--carbon);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--carbon);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vermilion);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
